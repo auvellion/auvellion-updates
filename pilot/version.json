@@ -1,6 +1,6 @@
 {
   "format": 1,
   "schluessel_id": "c9541fc547024174",
-  "daten": "{\"art\":\"version\",\"datum\":\"2026-11-27\",\"downloads\":{\"mac\":{\"datei\":\"pilot-v0.26.5.bin\",\"groesse\":39635656,\"sha256\":\"e8f270b05d5bd887108a5a088d0c4672893c6c5b12f9789ae04b33523b189c74\",\"url\":\"https://github.com/auvellion/auvellion-updates/releases/download/pilot-v0.26.5/pilot-v0.26.5.bin\"},\"windows\":{\"datei\":\"pilot-windows-v0.26.5.bin\",\"groesse\":28292529,\"sha256\":\"e8a87dd906b5abdf92baa1502978a9e4eaa6389a5625d492bf4cbd649b6e2046\",\"url\":\"https://raw.githubusercontent.com/auvellion/auvellion-updates/main/pilot/pilot-windows-v0.26.5.bin\"}},\"format\":1,\"hinweise\":\"Dashboard frei bei Absagen\",\"produkt\":\"pilot\",\"version\":\"0.26.5\"}",
-  "signatur": "kqE7JGrUUzdkt8KWU6WuWxH7oTcUm5g1UFcsYgjqBFy2jRdWnQ11SFGNx3SFI7XrD6v5/Km2vMX5wRfIf7PjAA=="
+  "daten": "{\"art\":\"version\",\"datum\":\"2026-12-08\",\"downloads\":{\"mac\":{\"datei\":\"pilot-v0.27.0.bin\",\"groesse\":39680999,\"sha256\":\"a6e3810a58406f1dd895e222bebb318cc8f26d16f125cd79c95948b8393d195a\",\"url\":\"https://github.com/auvellion/auvellion-updates/releases/download/pilot-v0.27.0/pilot-v0.27.0.bin\"},\"windows\":{\"datei\":\"pilot-windows-v0.27.0.bin\",\"groesse\":28339611,\"sha256\":\"fd17bd1f386a6b29c0bbb7c74df11f423ed372710c718ce054e018b77cdad3d3\",\"url\":\"https://raw.githubusercontent.com/auvellion/auvellion-updates/main/pilot/pilot-windows-v0.27.0.bin\"}},\"format\":1,\"hinweise\":\"Urlaubsplanung\",\"produkt\":\"pilot\",\"version\":\"0.27.0\"}",
+  "signatur": "1gjV1yo6tV5lRMfwaGyj4+i2J+clPy1L/qdLIqDPAqNTIRnuj3WyIEC2hQX+j0rpQ5Dlhk5sADQg/2u6ZY65Bg=="
 }
