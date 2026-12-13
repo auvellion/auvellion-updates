@@ -1,6 +1,6 @@
 {
   "format": 1,
   "schluessel_id": "c9541fc547024174",
-  "daten": "{\"anbieter\":{\"name\":\"Auvellion Software\",\"zeiten\":\"Mo–Fr 10–18 Uhr\"},\"art\":\"lizenzstatus\",\"erstellt_am\":\"2026-12-13T11:00:42+01:00\",\"format\":1,\"lizenzen\":{\"50beeab4c7c59fd49eb740d3e54cad0a\":{\"geraete\":[\"807fdcb083e80c73f4f4eca39a2238a5\"],\"max_geraete\":3,\"meldung\":\"Test: gesperrt\",\"sperre_ab\":\"2026-12-13\",\"status\":\"gesperrt\",\"vertrag_ende\":\"2027-10-31\"}},\"preise\":[],\"produkt\":\"capellia\"}",
-  "signatur": "KrGmCzzQ7iTiRn/vi6LLOTBifLsGWFjp6m3NMnAhZ/xr+ouKVnpfhfC9OwiOaNd6PFlAnlzCk/rvsARwvavCDw=="
+  "daten": "{\"anbieter\":{\"name\":\"Auvellion Software\",\"zeiten\":\"Mo–Fr 10–18 Uhr\"},\"art\":\"lizenzstatus\",\"erstellt_am\":\"2026-12-13T11:09:13+01:00\",\"format\":1,\"lizenzen\":{\"50beeab4c7c59fd49eb740d3e54cad0a\":{\"geraete\":[\"807fdcb083e80c73f4f4eca39a2238a5\"],\"lesen_bis\":\"2027-11-28\",\"max_geraete\":3,\"meldung\":\"\",\"sperre_ab\":null,\"status\":\"gekuendigt\",\"vertrag_ende\":\"2027-10-31\"}},\"preise\":[],\"produkt\":\"capellia\"}",
+  "signatur": "NifrnkbQsrOd5SqtuCzIudXMLf6JwO+LzsxDtNqoTP1dA+4FL3lDt0fvkeFb7ekodd0ooWz1BNNWF3nVytGZDA=="
 }
