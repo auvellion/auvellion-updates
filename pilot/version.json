@@ -1,6 +1,6 @@
 {
   "format": 1,
   "schluessel_id": "c9541fc547024174",
-  "daten": "{\"art\":\"version\",\"datum\":\"2026-12-13\",\"downloads\":{\"mac\":{\"datei\":\"pilot-v0.28.0.bin\",\"groesse\":39693881,\"sha256\":\"c469290b1a6eaf5b88170fbd7a93fd95952d9fae5e091965002a51274bcb8939\",\"url\":\"https://github.com/auvellion/auvellion-updates/releases/download/pilot-v0.28.0/pilot-v0.28.0.bin\"},\"windows\":{\"datei\":\"pilot-windows-v0.28.0.bin\",\"groesse\":28352357,\"sha256\":\"34668974c463244b89b57e8889dcd62751c85315117df2268018cf40ac8609b2\",\"url\":\"https://raw.githubusercontent.com/auvellion/auvellion-updates/main/pilot/pilot-windows-v0.28.0.bin\"}},\"format\":1,\"hinweise\":\"Kalender, Wechselwochen und die Chefin im Team\",\"produkt\":\"pilot\",\"version\":\"0.28.0\"}",
-  "signatur": "BcAI9GKKCuLXdF6yV0LELx2EJVRsuRCzljDpGL72dTB0JGSfkeD8mg1Z776iz/m70nFWXm2tIl78Qrva2J65DQ=="
+  "daten": "{\"art\":\"version\",\"datum\":\"2026-12-14\",\"downloads\":{\"mac\":{\"datei\":\"pilot-v0.29.0.bin\",\"groesse\":39709630,\"sha256\":\"1bcb1efb36276461c49f9a3935ece7ac5d76624e0c4de20ac0a97e9a6ed6cc60\",\"url\":\"https://github.com/auvellion/auvellion-updates/releases/download/pilot-v0.29.0/pilot-v0.29.0.bin\"},\"windows\":{\"datei\":\"pilot-windows-v0.29.0.bin\",\"groesse\":28366078,\"sha256\":\"095ff726e64aac5cc08822875c5c26b1181c20d206763fcbe3953080f2ff89d9\",\"url\":\"https://raw.githubusercontent.com/auvellion/auvellion-updates/main/pilot/pilot-windows-v0.29.0.bin\"}},\"format\":1,\"hinweise\":\"Z-Bon einlesen\",\"produkt\":\"pilot\",\"version\":\"0.29.0\"}",
+  "signatur": "ajnPvVav0+QLP065vBuNVJ0LAQNyxWToxfGMKW+FrpUdtqe4b1BQUFWpQHZuGkAIpzJ04WuIDnW0aPTmzRMaCA=="
 }
