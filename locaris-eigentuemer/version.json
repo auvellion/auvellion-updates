@@ -1,0 +1,6 @@
+{
+  "format": 1,
+  "schluessel_id": "c9541fc547024174",
+  "daten": "{\"art\":\"version\",\"datum\":\"2026-12-14\",\"downloads\":{\"mac\":{\"datei\":\"Locaris-Eigentuemer-v0.5.0.zip\",\"groesse\":22141003,\"sha256\":\"9910202490a20b9ab5162f97e6b4025672db970a1713785f1673836768da4fb0\",\"url\":\"https://github.com/auvellion/auvellion-updates/releases/download/locaris-eigentuemer-v0.5.0/Locaris-Eigentuemer-v0.5.0.zip\"}},\"format\":1,\"hinweise\":\"Neues Update Verfügbar\",\"produkt\":\"locaris-eigentuemer\",\"version\":\"0.5.0\"}",
+  "signatur": "D5EbZBRqIIqWgSGI+ARnRzrEj2LNFUatPO/CwPJ6v1avz9Ch4k2lgkdmsQUSVgC+qb7sbZ3QgM8laau+pJ+gAQ=="
+}
